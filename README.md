@@ -1,4 +1,3 @@
-# HackerRank-3rdSem-Portfolio
 # HackerRank 3rd Semester Portfolio
 
 ## Student Details
