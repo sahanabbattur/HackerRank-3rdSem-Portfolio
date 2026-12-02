@@ -74,6 +74,9 @@ HackerRank-3rdSem-Portfolio/
 ## HackerRank Skill Badges
 
 **Problem Solving:** Badge earned.
+## HackerRank Badge
+
+- Java: 3-Star Badge ⭐⭐⭐
 
 The HackerRank badge screenshot and profile are maintained as evidence of programming progress.
 
